@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.pytest_cache/
+triage_*.csv
+triage_*.md
+report_*.json
