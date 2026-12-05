@@ -40,7 +40,7 @@ Start at 50, then:
 
 ## Responsible use
 
-For legitimate research only: due diligence, verification, authorised investigations. The script makes one ordinary GET request per claimed profile with an identifying User-Agent and a delay between requests. It does not log in, bypass access controls or collect anything beyond the public page. Profiles of private individuals are personal data — handle results accordingly (e.g. GDPR).
+For legitimate research only: due diligence, verification, authorised investigations. The script makes one ordinary GET request per claimed profile with a standard browser User-Agent and a delay between requests. It does not log in, bypass access controls or collect anything beyond the public page. Profiles of private individuals are personal data — handle results accordingly (e.g. GDPR).
 
 ## Tests
 
@@ -51,4 +51,4 @@ pytest -q
 
 ## Provenance
 
-Rewritten in October 2026 after the original script was lost; developed with AI assistance.
+Rewritten in October 2026 after the original script was lost.

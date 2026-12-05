@@ -24,7 +24,7 @@ from urllib.parse import urlparse
 
 import requests
 
-USER_AGENT = "maigret-triage/0.1 (+https://github.com/spoofygoofies/maigret-triage)"
+USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 TIMEOUT = 15
 
 # Phrases that usually mean "this profile does not exist", even when the server answers 200.
